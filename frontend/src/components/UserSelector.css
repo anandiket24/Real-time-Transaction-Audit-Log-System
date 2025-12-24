@@ -1,0 +1,31 @@
+.user-selector {
+  background: white;
+  border-radius: 10px;
+  padding: 15px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-selector label {
+  font-weight: 600;
+  color: #667eea;
+  margin-right: 10px;
+}
+
+.user-select {
+  padding: 8px 15px;
+  border: 2px solid #667eea;
+  border-radius: 6px;
+  font-size: 1rem;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  min-width: 250px;
+}
+
+.user-select:focus {
+  outline: none;
+  border-color: #764ba2;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
